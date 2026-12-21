@@ -20,6 +20,16 @@ A local task board where **Claude Code, Codex, Gemini CLI and OpenCode** agents 
 
 [Repository](https://github.com/pedrooot/goatboard) · [Docs](https://goatboard.mintlify.site)
 
+### 🏷️ [tagctl](https://github.com/unicrons/tagctl)
+
+Audit, fix and enforce cloud resource tags: `scan` what is wrong, review the `plan`, then `apply` it.
+
+- AWS (106 resource types), GCP, Azure and Kubernetes labels, in one binary
+- CI native: SARIF, JUnit, compliance gates and Terraform plan checks
+- Findings as OCSF, plus FinOps signals for the spend your tags miss
+
+[Repository](https://github.com/unicrons/tagctl) · [Website](https://tagctl.dev)
+
 ## Current focus
 
 - Compliance frameworks and checks in Prowler
